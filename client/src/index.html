@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Log accessibility issues and their remediation priority.">
+  <title>Accessibility Issue Log</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <main id="main" tabindex="-1">
+    <h1>Accessibility Issue Log</h1>
+    <form id="issue-form">
+      <label for="title">Issue title</label>
+      <input id="title" name="title" required>
+      <label for="priority">Priority</label>
+      <select id="priority" name="priority">
+        <option value="high">High</option>
+        <option value="medium" selected>Medium</option>
+        <option value="low">Low</option>
+      </select>
+      <button type="submit">Add issue</button>
+    </form>
+    <p id="status" role="status"></p>
+    <h2>Logged issues</h2>
+    <ul id="issues"></ul>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
